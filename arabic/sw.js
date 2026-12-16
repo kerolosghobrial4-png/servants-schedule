@@ -1,6 +1,6 @@
 /* Offline cache for Harf. Bump VERSION when files change. */
-const VERSION = 'harf-v1';
-const FILES = ['./', 'index.html', 'styles.css?v=1', 'app.js?v=1', 'speech.js?v=1', 'manifest.webmanifest',
+const VERSION = 'harf-v2';
+const FILES = ['./', 'index.html', 'styles.css?v=1', 'app.js?v=1', 'speech.js?v=1', 'manifest.webmanifest', 'android-bridge.js',
   'content/letters.js?v=1', 'content/words.js?v=1', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
